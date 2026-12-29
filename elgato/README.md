@@ -4,7 +4,7 @@
 
 ## Install
 
-1. Download [com.diy.obs.streamDeckPlugin](https://github.com/cherry-terry/obs-deck-v1.0.0/raw/main/elgato/com.diy.obs.streamDeckPlugin).
+1. Download [com.diy.obs.streamDeckPlugin](https://github.com/cherry-terry/obs-deck-v1.0.0/releases/latest/download/com.diy.obs.streamDeckPlugin).
 2. Double-click the file and confirm the installation in the Stream Deck app.
 
 Needs Windows and the Stream Deck app 7.1 or newer.

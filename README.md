@@ -8,7 +8,7 @@ Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Str
 
 <p align="center"><img src="obs-steam-deck-social-banner.jpg" width="1280" alt="OBS Deck on an AKP03E"></p>
 
-<p align="center"><a href="https://deck.k10pixel.com/?app=obs-deck"><img src="https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge" alt="Live demo"></a> <a href="elgato"><img src="https://img.shields.io/badge/Elgato_Stream_Deck-beta-f3fe39?style=for-the-badge" alt="Elgato Stream Deck: beta"></a></p>
+<p align="center"><a href="https://deck.k10pixel.com/?app=obs-deck"><img src="https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge" alt="Live demo"></a> <a href="https://github.com/cherry-terry/obs-deck-v1.0.0/releases/latest"><img src="https://img.shields.io/github/downloads/cherry-terry/obs-deck-v1.0.0/total?style=for-the-badge&amp;label=downloads&amp;color=2ecc71" alt="Downloads"></a> <a href="elgato"><img src="https://img.shields.io/badge/Elgato_Stream_Deck-beta-f3fe39?style=for-the-badge" alt="Elgato Stream Deck: beta"></a></p>
 
 ## Contents
 
@@ -43,7 +43,7 @@ Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Str
 
 ### Elgato Stream Deck (beta)
 
-1. Download [com.diy.obs.streamDeckPlugin](https://github.com/cherry-terry/obs-deck-v1.0.0/raw/main/elgato/com.diy.obs.streamDeckPlugin).
+1. Download [com.diy.obs.streamDeckPlugin](https://github.com/cherry-terry/obs-deck-v1.0.0/releases/latest/download/com.diy.obs.streamDeckPlugin).
 2. Double-click the file and confirm the installation in the Stream Deck app.
 3. Drag actions from the **OBS Deck** category onto your keys, or onto the dials of a Stream Deck +.
 
