@@ -6,7 +6,7 @@ It talks to the WebSocket server built into OBS 28 and newer and follows OBS eve
 
 <p align="center"><img src="obs-steam-deck-social-banner.jpg" width="1280" alt="OBS Deck on an AKP03E"></p>
 
-<p align="center"><a href="https://deck.k10pixel.com/?app=obs-deck"><img src="https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge" alt="Live demo"></a> <img src="https://img.shields.io/badge/Elgato_Stream_Deck-coming_soon-f3fe39?style=for-the-badge" alt="Elgato Stream Deck: coming soon"></p>
+<p align="center"><a href="https://deck.k10pixel.com/?app=obs-deck"><img src="https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge" alt="Live demo"></a> <a href="elgato"><img src="https://img.shields.io/badge/Elgato_Stream_Deck-beta-f3fe39?style=for-the-badge" alt="Elgato Stream Deck: beta"></a></p>
 
 ## Contents
 
@@ -177,7 +177,7 @@ How it plays: with Studio Mode on, tap a scene key once to load it in preview (g
 
 ## More plugins
 
-Try this plugin in the browser and see the others at [deck.k10pixel.com](https://deck.k10pixel.com/). A version for Elgato Stream Deck is coming soon.
+Try this plugin in the browser and see the others at [deck.k10pixel.com](https://deck.k10pixel.com/). A beta version for Elgato Stream Deck is in the [elgato](elgato) folder, not tested on a real device yet.
 
 ---
 

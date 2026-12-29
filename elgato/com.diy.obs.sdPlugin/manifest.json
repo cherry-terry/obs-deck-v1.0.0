@@ -1,0 +1,324 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "com.diy.obs",
+  "Name": "OBS Deck",
+  "Version": "1.0.0.0",
+  "Author": "cherry-terry",
+  "Description": "OBS Studio on your Stream Deck: dials for every audio track with live meters, stream and record with on-air frames, scenes, virtual camera, replay and more. Uses the WebSocket server built into OBS 28+. Beta for Elgato Stream Deck.",
+  "URL": "https://deck.k10pixel.com/?app=obs-deck",
+  "Icon": "static/plugin",
+  "Category": "OBS Deck",
+  "CategoryIcon": "static/category",
+  "CodePath": "plugin/index.js",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "Nodejs": {
+    "Version": "24"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Actions": [
+    {
+      "Name": "Track Volume",
+      "UUID": "com.diy.obs.track",
+      "Icon": "static/list-track",
+      "Tooltip": "Volume of an OBS audio input. Dial: turn to change, press to mute. Key: live level, tap to mute",
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
+      "Encoder": {
+        "Icon": "static/list-track",
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Volume",
+          "Push": "Mute",
+          "Touch": "Mute"
+        }
+      },
+      "States": [
+        {
+          "Image": "static/key-track",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Track Switcher",
+      "UUID": "com.diy.obs.switcher",
+      "Icon": "static/list-switcher",
+      "Tooltip": "Pick an OBS audio input. Dial: turn to pick, press to mute it. Key: tap for the next one, hold to mute",
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
+      "Encoder": {
+        "Icon": "static/list-switcher",
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Choose input",
+          "Push": "Mute",
+          "Touch": "Mute"
+        }
+      },
+      "States": [
+        {
+          "Image": "static/key-switcher",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Duo Meter",
+      "UUID": "com.diy.obs.duo",
+      "Icon": "static/list-duo",
+      "Tooltip": "Two audio inputs on one key with live levels. Tap mutes the top one, hold mutes the bottom one",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-duo",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Mic Mute",
+      "UUID": "com.diy.obs.mic",
+      "Icon": "static/list-mic",
+      "Tooltip": "Mute or unmute a microphone in OBS",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-mic",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Stream",
+      "UUID": "com.diy.obs.stream",
+      "Icon": "static/list-stream",
+      "Tooltip": "Tap to go live, hold to stop. Shows time on air, bitrate and dropped frames",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-stream",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Record",
+      "UUID": "com.diy.obs.record",
+      "Icon": "static/list-record",
+      "Tooltip": "Tap to start, tap again to pause or resume, hold to stop",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-record",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Scene",
+      "UUID": "com.diy.obs.scene",
+      "Icon": "static/list-scene",
+      "Tooltip": "Switch to a scene, or up to 4 scenes in turn. In Studio Mode a tap sends it to preview, a second tap puts it on air; hold cuts straight to air",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-scene",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Scene Switcher",
+      "UUID": "com.diy.obs.scenesw",
+      "Icon": "static/list-scenesw",
+      "Tooltip": "Pick a scene. Dial: turn to pick, press to put it on air. Key: shows the pick, tap to put it on air",
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
+      "Encoder": {
+        "Icon": "static/list-scenesw",
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Choose scene",
+          "Push": "Go to scene",
+          "Touch": "Go to scene"
+        }
+      },
+      "States": [
+        {
+          "Image": "static/key-scenesw",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Source Visibility",
+      "UUID": "com.diy.obs.source",
+      "Icon": "static/list-source",
+      "Tooltip": "Show or hide a source in a scene",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-source",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Virtual Camera",
+      "UUID": "com.diy.obs.vcam",
+      "Icon": "static/list-vcam",
+      "Tooltip": "Start or stop the OBS virtual camera",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-vcam",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Replay Buffer",
+      "UUID": "com.diy.obs.replay",
+      "Icon": "static/list-replay",
+      "Tooltip": "Tap to save the replay (or start the buffer), hold to stop it",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-replay",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Screenshot",
+      "UUID": "com.diy.obs.screenshot",
+      "Icon": "static/list-screenshot",
+      "Tooltip": "Save a screenshot of the program scene to the recording folder",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-screenshot",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Studio Mode",
+      "UUID": "com.diy.obs.studio",
+      "Icon": "static/list-studio",
+      "Tooltip": "Turn Studio Mode on or off",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-studio",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Stats",
+      "UUID": "com.diy.obs.stats",
+      "Icon": "static/list-stats",
+      "Tooltip": "FPS, CPU and dropped frames",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-stats",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    }
+  ]
+}
