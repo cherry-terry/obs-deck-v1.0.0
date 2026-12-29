@@ -4,6 +4,8 @@ OBS Studio on the Ajazz AKP03E (and other Stream Dock devices): knobs for every 
 
 It talks to the WebSocket server built into OBS 28 and newer and follows OBS events, so the keys stay right even when you click things in OBS itself. If OBS closes, the keys turn grey and the plugin reconnects on its own.
 
+Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Stream Deck](elgato), in beta.
+
 <p align="center"><img src="obs-steam-deck-social-banner.jpg" width="1280" alt="OBS Deck on an AKP03E"></p>
 
 <p align="center"><a href="https://deck.k10pixel.com/?app=obs-deck"><img src="https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge" alt="Live demo"></a> <a href="elgato"><img src="https://img.shields.io/badge/Elgato_Stream_Deck-beta-f3fe39?style=for-the-badge" alt="Elgato Stream Deck: beta"></a></p>
