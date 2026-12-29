@@ -9,6 +9,12 @@
 
 Needs Windows and the Stream Deck app 7.1 or newer.
 
+## Touch strip
+
+**Stream Deck +** shows every dial on the touch strip. Turn a dial to change the volume, choose an input or a scene. Press it, or tap the strip, to mute or to go to the scene.
+
+<img src="../screenshots/elgato-touch-strip.png" alt="Touch strip of Stream Deck +: microphone and music levels, a muted track and the live scene" width="820">
+
 ## Notes
 
 - Turn on the WebSocket server in OBS, see the [main README](../README.md#connect-to-obs).

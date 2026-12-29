@@ -49,6 +49,10 @@ Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Str
 
 Needs Windows and the Stream Deck app 7.1 or newer. Not tested on a real Elgato device yet: if something does not work, please open an issue.
 
+**Stream Deck +** shows every dial on the touch strip. Turn a dial to change the volume, choose an input or a scene. Press it, or tap the strip, to mute or to go to the scene.
+
+<img src="screenshots/elgato-touch-strip.png" alt="Touch strip of Stream Deck +: microphone and music levels, a muted track and the live scene" width="820">
+
 ## Connect to OBS
 
 1. In OBS open **Tools > WebSocket Server Settings** and tick **Enable WebSocket server**.
