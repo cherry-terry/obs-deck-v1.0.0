@@ -35,9 +35,19 @@ Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Str
 
 ## Install
 
+### Ajazz and other Stream Dock devices
+
 1. Download `com.diy.obs.sdPlugin` from the [releases](../../releases) (or clone this repository).
 2. Copy the `com.diy.obs.sdPlugin` folder to `%APPDATA%\HotSpot\StreamDock\plugins`.
 3. Restart Stream Dock. The actions appear in the **OBS Deck** category.
+
+### Elgato Stream Deck (beta)
+
+1. Download [com.diy.obs.streamDeckPlugin](https://github.com/cherry-terry/obs-deck-v1.0.0/raw/main/elgato/com.diy.obs.streamDeckPlugin).
+2. Double-click the file and confirm the installation in the Stream Deck app.
+3. Drag actions from the **OBS Deck** category onto your keys, or onto the dials of a Stream Deck +.
+
+Needs Windows and the Stream Deck app 7.1 or newer. Not tested on a real Elgato device yet: if something does not work, please open an issue.
 
 ## Connect to OBS
 
