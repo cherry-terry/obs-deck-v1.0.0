@@ -4,7 +4,7 @@
   "Name": "OBS Deck",
   "Version": "1.0.0.0",
   "Author": "cherry-terry",
-  "Description": "OBS Studio on your Stream Deck: dials for every audio track with live meters, stream and record with on-air frames, scenes, virtual camera, replay and more. Uses the WebSocket server built into OBS 28+. Beta for Elgato Stream Deck.",
+  "Description": "OBS Studio on your Stream Deck: dials for every audio track with live meters, stream and record with on-air frames, scenes, virtual camera, replay and more. Uses the WebSocket server built into OBS 28+.",
   "URL": "https://deck.k10pixel.com/?app=obs-deck",
   "Icon": "static/plugin",
   "Category": "OBS Deck",

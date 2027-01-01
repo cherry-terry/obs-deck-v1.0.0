@@ -4,11 +4,11 @@ OBS Studio on the Ajazz AKP03E (and other Stream Dock devices): knobs for every 
 
 It talks to the WebSocket server built into OBS 28 and newer and follows OBS events, so the keys stay right even when you click things in OBS itself. If OBS closes, the keys turn grey and the plugin reconnects on its own.
 
-Made for the Ajazz AKP03E. Also for MiraBox, VSDinside and [Fifine AmpliGame D6](#which-devices-work), which use the same app. There is also a [version for Elgato Stream Deck](elgato), in beta.
+Made for the Ajazz AKP03E. Also for MiraBox, VSDinside and [Fifine AmpliGame D6](#which-devices-work), which use the same app. There is also a [version for Elgato Stream Deck](elgato).
 
 <p align="center"><img src="obs-steam-deck-social-banner.jpg" width="1280" alt="OBS Deck on an AKP03E"></p>
 
-<p align="center"><a href="https://deck.k10pixel.com/?app=obs-deck"><img src="https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge" alt="Live demo"></a> <a href="https://github.com/cherry-terry/obs-deck-v1.0.0/releases/latest"><img src="https://img.shields.io/github/downloads/cherry-terry/obs-deck-v1.0.0/total?style=for-the-badge&amp;label=downloads&amp;color=2ecc71" alt="Downloads"></a> <a href="https://github.com/cherry-terry/obs-deck-v1.0.0/issues/new"><img src="https://img.shields.io/badge/Report_a_problem-GitHub-ff6b5e?style=for-the-badge" alt="Report a problem"></a> <a href="elgato"><img src="https://img.shields.io/badge/Elgato_Stream_Deck-beta-f3fe39?style=for-the-badge" alt="Elgato Stream Deck: beta"></a></p>
+<p align="center"><a href="https://deck.k10pixel.com/?app=obs-deck"><img src="https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge" alt="Live demo"></a> <a href="https://github.com/cherry-terry/obs-deck-v1.0.0/releases/latest"><img src="https://img.shields.io/github/downloads/cherry-terry/obs-deck-v1.0.0/total?style=for-the-badge&amp;label=downloads&amp;color=2ecc71" alt="Downloads"></a> <a href="https://github.com/cherry-terry/obs-deck-v1.0.0/issues/new"><img src="https://img.shields.io/badge/Report_a_problem-GitHub-ff6b5e?style=for-the-badge" alt="Report a problem"></a> <a href="elgato"><img src="https://img.shields.io/badge/Elgato_Stream_Deck-supported-3ddc84?style=for-the-badge" alt="Elgato Stream Deck: supported"></a></p>
 
 ## Contents
 
@@ -41,7 +41,7 @@ Made for the Ajazz AKP03E. Also for MiraBox, VSDinside and [Fifine AmpliGame D6]
 | Ajazz AKP03E | 3 | Tested |
 | Other Ajazz, MiraBox and VSDinside devices with the Stream Dock app | depends on the model | Should work, not tested |
 | Fifine AmpliGame D6 with the fifine Control Deck app | none | Should work, not tested |
-| Elgato Stream Deck | only Stream Deck + | [Beta](elgato), not tested on a device |
+| Elgato Stream Deck | only Stream Deck + | [Works](elgato), tested with Stream Deck Mobile |
 
 ### No knobs on your device?
 
@@ -67,13 +67,13 @@ Stream, record, sources, replay, screenshot and the other actions never need a k
 
 On a Fifine D6 the app is called **fifine Control Deck** (3.10.188 or newer). The folder and the steps are the same.
 
-### Elgato Stream Deck (beta)
+### Elgato Stream Deck
 
 1. Download [com.diy.obs.streamDeckPlugin](https://github.com/cherry-terry/obs-deck-v1.0.0/releases/latest/download/com.diy.obs.streamDeckPlugin).
 2. Double-click the file and confirm the installation in the Stream Deck app.
 3. Drag actions from the **OBS Deck** category onto your keys, or onto the dials of a Stream Deck +.
 
-Needs Windows and the Stream Deck app 7.1 or newer. Not tested on a real Elgato device yet: if something does not work, please [open an issue](https://github.com/cherry-terry/obs-deck-v1.0.0/issues/new).
+Needs Windows and the Stream Deck app 7.1 or newer. If something does not work, please [open an issue](https://github.com/cherry-terry/obs-deck-v1.0.0/issues/new).
 
 **Stream Deck +** shows every dial on the touch strip. Turn a dial to change the volume, choose an input or a scene. Press it, or tap the strip, to mute or to go to the scene.
 
